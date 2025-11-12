@@ -1,0 +1,9 @@
+public static void main (String [args]){
+
+WebDriver driver = new ChromeDriver();
+
+driver.get("https://omrbranch.com/");
+
+driver.Manage().Window().Maximize();
+
+WebElement driver.findElement(By.id("email"));
